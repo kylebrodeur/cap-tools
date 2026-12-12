@@ -13,6 +13,6 @@
     "cap-tools-skills": "bin/install-skill.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=24"
   }
 }
